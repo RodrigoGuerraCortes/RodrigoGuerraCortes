@@ -4,77 +4,91 @@
 
 **Healthcare Systems · APIs · Distributed Systems · Automation · Applied AI**
 
-I am a software engineer from Chile with **15+ years of experience** building and evolving backend systems, integrations, healthcare platforms, and business-critical applications.
+I am a software engineer from Chile with **15+ years of experience** building and evolving backend systems, integrations, healthcare platforms and business-critical applications.
 
-My strongest area is turning complex system-to-system workflows into **reliable APIs, integrations, asynchronous processes, and maintainable backend services**. I also work with applied AI and workflow automation, always focusing on practical use cases rather than AI for its own sake.
+My strongest area is turning complex system-to-system workflows into **reliable APIs, integrations, asynchronous processes and maintainable backend services**.
 
-I am currently open to **selected freelance projects**, especially projects involving backend development, API integrations, healthcare technology, process automation, or applied AI.
+I am currently open to **selected freelance projects** involving backend development, API integrations, healthcare technology, process automation and applied AI.
 
 ---
 
 ## What I can help with
 
-- **API integrations & interoperability** — REST, SOAP, third-party systems, authentication, data transformation and synchronization.
-- **Backend development** — Go, Laravel/PHP and Python services with PostgreSQL and clean, testable architectures.
-- **Event-driven systems** — asynchronous processing, RabbitMQ, Redis, retries, idempotency and traceability.
-- **Healthcare software** — clinical systems, patient workflows, telemedicine, interoperability and health-sector integrations.
-- **Legacy modernization** — improving existing applications, APIs, deployment processes and maintainability without unnecessary rewrites.
-- **Process automation** — replacing repetitive manual workflows with backend services, scheduled jobs and integrations.
-- **Applied AI prototypes** — LLM integrations, internal assistants and human-in-the-loop workflows connected to real systems.
+### API & system integrations
+
+REST / SOAP integrations, authentication, third-party APIs, data mapping, synchronization, webhooks, retries and failure handling.
+
+### Backend engineering
+
+Go, Laravel/PHP and Python services backed by PostgreSQL, with automated tests, Docker and maintainable architecture.
+
+### Event-driven & asynchronous workflows
+
+RabbitMQ, Redis, background processing, idempotency, traceability and integration reliability.
+
+### Healthcare technology
+
+Patient workflows, clinical systems, telemedicine, healthcare interoperability and integration between heterogeneous systems.
+
+### Automation & applied AI
+
+Internal automation, scheduled processes, LLM integrations and human-in-the-loop workflows connected to existing business systems.
 
 ---
 
-## Selected professional work
+## Selected professional case studies
 
-### 🏥 BUPA Chile — Healthcare Interoperability
+### 🏥 [BUPA Chile — Healthcare Interoperability](https://github.com/RodrigoGuerraCortes/portafolio-BUPA)
 
-Healthcare integration work involving **Go, REST/SOAP APIs, PostgreSQL, Redis, RabbitMQ, Docker and event-driven services**. Projects include patient identity synchronization, master/reference data, ETL processes and interoperability between heterogeneous clinical systems.
+Backend and integration work involving **Go, REST/SOAP APIs, PostgreSQL, Redis, RabbitMQ, Docker and event-driven workflows** for healthcare interoperability, patient identity processes and reference-data integration.
 
-**Case study:** [BUPA Healthcare Interoperability Ecosystem](https://github.com/RodrigoGuerraCortes/portafolio-BUPA)
+### 🏥 [Hospital El Carmen — Telemedicine Platform](https://github.com/RodrigoGuerraCortes/portafolio-hospital-el-carmen)
 
-### 🏥 Hospital El Carmen — Telemedicine Platform
+Senior development work on a telemedicine platform combining appointment scheduling, clinical workflows and Jitsi/WebRTC video sessions. The platform served **30,000+ users** during the project period.
 
-Participated as a senior developer in the design and implementation of a telemedicine platform connecting patients and healthcare professionals, including appointment scheduling, clinical workflows and real-time video integration.
+`Laravel` · `Angular` · `PostgreSQL` · `Jitsi/WebRTC` · `Docker`
 
-**Stack:** Laravel · Angular · PostgreSQL · Jitsi/WebRTC · Docker
+### 🏛️ [Zecovery — Payments & Document Systems](https://github.com/RodrigoGuerraCortes/portafolio-zecovery)
 
-**Case study:** [Hospital El Carmen Telemedicine Platform](https://github.com/RodrigoGuerraCortes/portafolio-hospital-el-carmen)
+Municipal payment systems, secure AWS file delivery, electronic invoicing, document workflows and modernization of existing PHP applications.
 
-### 🏛️ Zecovery — Payments & Document Management
+`Laravel` · `Vue` · `PostgreSQL` · `AWS` · `Docker`
 
-Worked on municipal payment systems, document management, secure temporary file delivery through AWS, electronic invoicing and backend modernization for public-sector and enterprise clients.
+### 🏥 Public healthcare systems
 
-**Stack:** Laravel · Vue · PostgreSQL · AWS · Docker · GitLab CI/CD
-
-**Case study:** [Zecovery — Payment & Document Management Systems](https://github.com/RodrigoGuerraCortes/portafolio-zecovery)
-
-### 🏥 Public Healthcare Systems
-
-Earlier in my career I worked extensively in Chilean public healthcare, including the development and evolution of a **Hospital Information System used across more than 15 hospitals**, clinical/administrative workflows, TrakCare implementation, and web systems for public health institutions.
-
-This background is one of the reasons healthcare interoperability and mission-critical backend systems remain a core part of my professional specialization.
+Earlier in my career I worked extensively in Chilean public healthcare, including development and evolution of a **Hospital Information System deployed across more than 15 hospitals**, clinical and administrative workflows, TrakCare implementation and systems for public health institutions.
 
 ---
 
-## Selected engineering projects
+## Featured public engineering project
 
-### 🤖 [AI Backend](https://github.com/RodrigoGuerraCortes/ai-backend)
+### 🤖 [AI Backend — Go + Gemini](https://github.com/RodrigoGuerraCortes/ai-backend)
 
-Production-oriented backend built in **Go** integrating Google Gemini with clean architecture, mockable AI interfaces, automated tests, Docker and CI/CD.
+Inspectable Go code demonstrating how I isolate an external LLM provider behind a testable interface and integrate it into a backend with automated testing, Swagger validation, Docker and CI/CD.
 
-`Go` `Gemini` `Clean Architecture` `Testing` `Docker` `GitHub Actions`
+`Go` · `Gin` · `Gemini` · `Testing` · `Docker` · `GitHub Actions` · `GHCR`
 
-### ⚙️ [Go REST Template](https://github.com/RodrigoGuerraCortes/go-rest-template)
+---
 
-Reusable REST API foundation built with **Go, PostgreSQL, Ent, Atlas and Docker Compose**, designed around a clean separation of handlers, services and persistence.
+## Additional public code samples
 
-`Go` `PostgreSQL` `Ent` `Atlas` `Docker`
+- ⚙️ [Go REST Template](https://github.com/RodrigoGuerraCortes/go-rest-template) — Go + PostgreSQL + Ent + Atlas + Docker starter architecture.
+- 🩺 [FastAPI Medical Notes](https://github.com/RodrigoGuerraCortes/fastapi-medical-notes) — FastAPI + SQLAlchemy + PostgreSQL + pytest healthcare API example.
 
-### 🩺 [FastAPI Medical Notes](https://github.com/RodrigoGuerraCortes/fastapi-medical-notes)
+Most of my production experience belongs to private company or institutional repositories, so the professional case studies above describe the engineering problems and responsibilities without exposing proprietary source code.
 
-Healthcare-oriented API example using **FastAPI, SQLAlchemy, PostgreSQL, Pydantic and pytest**, with isolated test infrastructure.
+---
 
-`Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `Pytest`
+## Typical freelance engagements
+
+I am particularly interested in small and medium-sized engagements where the problem can be clearly scoped, for example:
+
+- diagnosing or repairing an unreliable API integration;
+- connecting two existing systems;
+- implementing a backend service or asynchronous workflow;
+- automating a repetitive internal process;
+- integrating an LLM into an existing application;
+- designing a proof of concept before committing to a larger implementation.
 
 ---
 
@@ -94,18 +108,6 @@ Vue · Angular · JavaScript
 
 **Engineering practices**  
 Automated testing · TDD · Clean Architecture · event-driven design · API documentation · observability
-
----
-
-## Current interests
-
-I am especially interested in projects where software interacts with real operational problems:
-
-- healthcare interoperability and automation;
-- reliable distributed systems;
-- AI-assisted workflows with human oversight;
-- internal business automation;
-- systems that connect existing software instead of replacing everything from scratch.
 
 ---
 
