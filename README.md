@@ -32,7 +32,33 @@ Patient workflows, clinical systems, telemedicine, healthcare interoperability a
 
 ### Automation & applied AI
 
-Internal automation, scheduled processes, LLM integrations and human-in-the-loop workflows connected to existing business systems.
+Internal automation, scheduled processes, LLM integrations, AI agent orchestration and human-in-the-loop workflows connected to existing business systems.
+
+---
+
+## Featured independent engineering case studies
+
+### 🤖 [Agent Handoff Protocol (AHP)](https://github.com/RodrigoGuerraCortes/portfolio-agent-handoff-protocol)
+
+A Python CLI and Git-backed protocol for coordinating AI-assisted software development through structured handoffs, human authorization, scoped execution, risk-adaptive QA and traceable closure.
+
+- **548 archived execution files** and **44 chain manifests** in the repository inventory (November 2026).
+- Applied across real personal software projects, with documented validation and recovery evidence.
+
+`Python` · `Git` · `AI Orchestration` · `Human-in-the-loop` · `Workflow State`
+
+### 🎬 [Autonomous AI Content Production](https://github.com/RodrigoGuerraCortes/portfolio-ai-content-automatio)
+
+A configuration-driven audiovisual production pipeline with speech synthesis, synchronized media rendering, scheduled cross-platform publishing and an editorial feedback loop.
+
+- **228 generated video records** and **498 accepted publication records** across YouTube and Facebook, audited in November 2026.
+- The associated YouTube channel recorded **234.6K views over 365 days** and **1,967 subscribers** at the November 2026 snapshot.
+
+`Python` · `FFmpeg` · `PostgreSQL` · `OpenAI` · `ElevenLabs` · `Platform APIs`
+
+[Watch actual channel output on YouTube](https://www.youtube.com/@OracionDiaria1Minuto/shorts).
+
+Both repositories contain sanitized technical case studies, architecture diagrams, evidence definitions and limitations rather than the private implementations. Publication acceptance is not equivalent to currently visible content, and channel-level audience figures are not wholly attributable to the audited pipeline.
 
 ---
 
@@ -60,7 +86,7 @@ Earlier in my career I worked extensively in Chilean public healthcare, includin
 
 ---
 
-## Featured public engineering project
+## Featured public code project
 
 ### 🤖 [AI Backend — Go + Gemini](https://github.com/RodrigoGuerraCortes/ai-backend)
 
